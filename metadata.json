@@ -1,0 +1,6 @@
+{
+  "name": "Hunter - Barbearia Premium",
+  "description": "Barbearia Premium com atendimento inteligente, inclusão neurodivergente (TEA), franquia, diagnóstico capilar por IA, clube de assinatura de produtos Hunter.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
