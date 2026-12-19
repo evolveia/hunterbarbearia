@@ -1,17 +1,17 @@
-import barberLucasImg from '../assets/images/barber_lucas_1796646993464.jpg';
-import barberMatheusImg from '../assets/images/barber_matheus_1796646992947.jpg';
-import barberRafaelImg from '../assets/images/barber_rafael_1796646993911.jpg';
-import heroBarberCraftImg from '../assets/images/hero_barber_craft_1796646992293.jpg';
-import heroAmazonBotanicalImg from '../assets/images/hero_amazon_botanical_1796646992530.jpg';
-import heroSlowmoPosterImg from '../assets/images/hero_slowmo_steam_1796646993064.jpg';
-import kitHunterCompletoImg from '../assets/images/kit_embaixador_completo_1796650177755.jpg';
-import kitHunterBarbaImg from '../assets/images/kit_embaixador_barba_1796650178237.jpg';
-import produtoHunterElixirImg from '../assets/images/produto_embaixador_elixir_1796650179890.jpg';
-import serviceCorteSignatureImg from '../assets/images/service_corte_signature_1796659045296.jpg';
-import serviceBarbaTerapiaImg from '../assets/images/service_barba_terapia_1796659045735.jpg';
-import serviceComboHunterImg from '../assets/images/service_combo_number_one_1796659046678.jpg';
-import serviceCorteInfantilImg from '../assets/images/service_corte_infantil_1796659046215.jpg';
-import serviceVisagismoAcabamentoImg from '../assets/images/service_visagismo_acabamento_1796659046427.jpg';
+import barberLucasImg from '../assets/images/barbers/lucas.jpg';
+import barberMatheusImg from '../assets/images/barbers/matheus.jpg';
+import barberRafaelImg from '../assets/images/barbers/rafael.jpg';
+import heroBarberCraftImg from '../assets/images/hero/barber-craft.jpg';
+import heroAmazonBotanicalImg from '../assets/images/hero/amazon-botanical.jpg';
+import heroSlowmoPosterImg from '../assets/images/hero/slowmo-steam.jpg';
+import kitHunterCompletoImg from '../assets/images/products/kit-hunter-completo.jpg';
+import kitHunterBarbaImg from '../assets/images/products/kit-hunter-barba.jpg';
+import produtoHunterElixirImg from '../assets/images/products/produto-hunter-elixir.jpg';
+import serviceCorteSignatureImg from '../assets/images/services/corte-signature.jpg';
+import serviceBarbaTerapiaImg from '../assets/images/services/barba-terapia.jpg';
+import serviceComboHunterImg from '../assets/images/services/combo-hunter.jpg';
+import serviceCorteInfantilImg from '../assets/images/services/corte-infantil.jpg';
+import serviceVisagismoAcabamentoImg from '../assets/images/services/visagismo-acabamento.jpg';
 import type {
   AmbassadorProductItem,
   BarberProfile,

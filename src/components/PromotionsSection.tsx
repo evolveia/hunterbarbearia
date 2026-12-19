@@ -5,7 +5,7 @@ import {
   buildWhatsAppUrl,
   formatBRL,
 } from '../data/barbershopData';
-import bgRitual from '../assets/images/bg_barber_ritual_1796650617162.jpg';
+import bgRitual from '../assets/images/backgrounds/ritual.jpg';
 import type { BookingPrefill } from '../types';
 import { useLanguage } from '../i18n/LanguageContext';
 import { Reveal } from './Reveal';

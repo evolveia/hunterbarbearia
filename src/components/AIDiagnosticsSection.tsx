@@ -16,7 +16,7 @@ import {
   buildWhatsAppUrl,
   formatBRL,
 } from '../data/barbershopData';
-import bgLounge from '../assets/images/bg_barber_lounge_1796650618323.jpg';
+import bgLounge from '../assets/images/backgrounds/lounge.jpg';
 import { useLanguage } from '../i18n/LanguageContext';
 import { Reveal } from './Reveal';
 import { SectionBackdrop } from './SectionBackdrop';

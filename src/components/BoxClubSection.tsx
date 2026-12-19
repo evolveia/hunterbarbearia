@@ -5,7 +5,7 @@ import {
   buildWhatsAppUrl,
   formatBRL,
 } from '../data/barbershopData';
-import bgBotanicals from '../assets/images/bg_barber_botanicals_1796650618884.jpg';
+import bgBotanicals from '../assets/images/backgrounds/botanicals.jpg';
 import { useLanguage } from '../i18n/LanguageContext';
 import { Reveal } from './Reveal';
 import { SectionBackdrop } from './SectionBackdrop';

@@ -3,9 +3,12 @@ import react from '@vitejs/plugin-react';
 import tailwindcss from '@tailwindcss/vite';
 import { VitePWA } from 'vite-plugin-pwa';
 
+const rawAppUrl = (process.env.APP_URL || '').trim();
+const isPreviewHost = /^https?:\/\/ais-(dev|pre)-/i.test(rawAppUrl);
+
 const siteOrigin = (
   process.env.VITE_SITE_URL ||
-  process.env.APP_URL ||
+  (!isPreviewHost ? rawAppUrl : '') ||
   (process.env.VERCEL_PROJECT_PRODUCTION_URL
     ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
     : '') ||

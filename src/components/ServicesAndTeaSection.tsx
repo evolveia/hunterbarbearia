@@ -5,7 +5,7 @@ import {
   TEA_PILLARS,
   formatBRL,
 } from '../data/barbershopData';
-import bgTools from '../assets/images/bg_barber_tools_1796650617550.jpg';
+import bgTools from '../assets/images/backgrounds/tools.jpg';
 import type { BookingPrefill } from '../types';
 import { useLanguage } from '../i18n/LanguageContext';
 import { Reveal } from './Reveal';
